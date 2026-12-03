@@ -11,6 +11,12 @@ on:
   pull_request:
     paths:
       - crates/stellar-registry-cli/CHANGELOG.md
+
+# A newer push supersedes a PR dry run; tag releases always finish.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 env:
   CARGO_INCREMENTAL: 0
   CARGO_NET_GIT_FETCH_WITH_CLI: true
