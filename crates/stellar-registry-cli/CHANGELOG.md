@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2](https://github.com/stellar-registry/cli/compare/stellar-registry-cli-v0.3.1...stellar-registry-cli-v0.3.2) - 2026-12-03
+
+### Fixed
+
+- support Secure Store and Ledger keys in deploy ([#117](https://github.com/stellar-registry/cli/pull/117))
+
 ## [0.3.1](https://github.com/stellar-registry/cli/compare/stellar-registry-cli-v0.3.0...stellar-registry-cli-v0.3.1) - 2026-11-09
 
 ### Added
