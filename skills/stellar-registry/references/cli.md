@@ -33,7 +33,7 @@ Versions must strictly increase for a given name. Only the original author can p
 
 ## Accounts (named G-addresses and smart accounts)
 
-Account names are a separate namespace from contract names, managed with `stellar registry account <command>`. The named address has to consent: it signs the naming transaction (pass its identity alias as the address), or it runs `account preauthorize` first for that name and owner. On a managed registry, where governance executes the call, preauthorizing is the only way. A preauthorization is single-use and lasts up to the network's max temporary-entry TTL (~180 days on mainnet). The CLI can't sign for a smart account yet; it has to sign with its own wallet.
+Account names are a separate namespace from contract names, managed with `stellar registry account <command>`. The named address has to consent: it signs the naming transaction (pass its identity alias as the address), or it runs `account preauthorize` first for that name and owner. On a managed registry, where governance executes the call, preauthorizing is the only way. A preauthorization is single-use and expires after about 7 days. The CLI can't sign for a smart account yet; it has to sign with its own wallet.
 
 | Command | Purpose | Key arguments |
 |---|---|---|

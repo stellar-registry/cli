@@ -9,6 +9,12 @@ on:
     branches:
       - main
 
+# Overlapping runs each open their own release PR; queue them instead.
+# Never cancel: this job also publishes and tags.
+concurrency:
+  group: release-plz-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   release-plz:
     name: Release-plz
