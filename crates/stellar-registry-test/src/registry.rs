@@ -39,7 +39,6 @@ impl RegistryTest {
             .unwrap()
             .run(&global::Args::default())
             .unwrap();
-        //let env = TestEnv::new("soroban-init-boilerplate");
 
         // Deploy registry contract
         // Set environment variables for testnet configuration
