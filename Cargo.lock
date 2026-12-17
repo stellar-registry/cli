@@ -5241,14 +5241,14 @@ dependencies = [
 
 [[package]]
 name = "stellar-registry"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "stellar-registry-macro",
 ]
 
 [[package]]
 name = "stellar-registry-build"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "expect-test",
  "semver",
@@ -5263,7 +5263,7 @@ dependencies = [
 
 [[package]]
 name = "stellar-registry-cli"
-version = "0.3.2"
+version = "0.3.3"
 dependencies = [
  "assert_cmd",
  "assert_fs",
@@ -5291,7 +5291,7 @@ dependencies = [
 
 [[package]]
 name = "stellar-registry-macro"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "proc-macro2",
  "quote",

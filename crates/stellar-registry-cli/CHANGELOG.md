@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.3](https://github.com/stellar-registry/cli/compare/stellar-registry-cli-v0.3.2...stellar-registry-cli-v0.3.3) - 2026-12-17
+
+### Fixed
+
+- preauthorize says preauths expire after about 7 days ([#145](https://github.com/stellar-registry/cli/pull/145))
+
+### Other
+
+- move to stellar-cli 30.1.0 and soroban-sdk 30 ([#119](https://github.com/stellar-registry/cli/pull/119))
+- update CLI crate authors to The Aha Company ([#146](https://github.com/stellar-registry/cli/pull/146))
+
 ## [0.3.2](https://github.com/stellar-registry/cli/compare/stellar-registry-cli-v0.3.1...stellar-registry-cli-v0.3.2) - 2026-12-03
 
 ### Fixed
